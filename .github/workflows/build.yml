@@ -8,6 +8,7 @@
 name: Build
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main, develop, quickBI-v3.0.0  ]
   pull_request:
